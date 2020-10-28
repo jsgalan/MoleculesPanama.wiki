@@ -6,3 +6,4 @@ Companion repository for the Analysis of the Bibliometric Impact of Novel Biomol
 ## Poster 
 ![Poster](https://www.iscb.org/images/stories/latinamerica2020/viewinghall/javier%20sanchez%20galan%20-%20Poster29%20-%20SanchezGalan.png)
 
+## Poster Presentation
