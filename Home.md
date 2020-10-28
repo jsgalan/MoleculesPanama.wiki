@@ -8,4 +8,4 @@ Companion repository for the Analysis of the Bibliometric Impact of Novel Biomol
 
 ## Poster Presentation
 
-![Presentation](https://drive.google.com/file/d/1z9OWG8qXsnUdodjay4jYuzmSySzGKC86/view?usp=sharing)
+![Presentation](https://github.com/jsgalan/MoleculesPanama/blob/main/presentation-viewhall.png)
